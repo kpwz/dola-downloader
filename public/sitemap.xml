@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 绑定自有域名后，把 https://your-domain.com 全部替换为真实域名 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://your-domain.com/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/zh-cn/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/zh-tw/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/es/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/pt-br/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/id/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/ms/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/ru/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/vi/</loc>
+  </url>
+  <url>
+    <loc>https://your-domain.com/fil/</loc>
+  </url>
+</urlset>

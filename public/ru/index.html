@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Скачать изображения и видео Dola без водяного знака — бесплатно</title>
+  <meta name="description" content="Бесплатный инструмент для скачивания изображений и видео, созданных ИИ в Dola (dola.com), без водяного знака. Вставьте ссылку на беседу и получите оригиналы за секунды." />
+  <meta name="keywords" content="dola без водяного знака, скачать изображение dola, dola watermark remover, скачать видео dola, dola downloader" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <!-- 绑定自有域名后：把下方 hreflang 与 sitemap.xml / robots.txt 里的相对网址替换为绝对网址 -->
+  <link rel="alternate" hreflang="en" href="/" />
+  <link rel="alternate" hreflang="zh-CN" href="/zh-cn/" />
+  <link rel="alternate" hreflang="zh-TW" href="/zh-tw/" />
+  <link rel="alternate" hreflang="es" href="/es/" />
+  <link rel="alternate" hreflang="pt-BR" href="/pt-br/" />
+  <link rel="alternate" hreflang="id" href="/id/" />
+  <link rel="alternate" hreflang="ms" href="/ms/" />
+  <link rel="alternate" hreflang="ru" href="/ru/" />
+  <link rel="alternate" hreflang="vi" href="/vi/" />
+  <link rel="alternate" hreflang="fil-PH" href="/fil/" />
+  <link rel="alternate" hreflang="x-default" href="/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dola Downloader — изображения и видео Dola без водяного знака" />
+  <meta property="og:description" content="Вставьте ссылку Dola и скачайте оригинальные изображения и видео без водяного знака. Бесплатно, без регистрации." />
+  <meta property="og:image" content="/og.png" />
+  <meta property="og:site_name" content="Dola Downloader" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dola Downloader — изображения и видео Dola без водяного знака" />
+  <meta name="twitter:description" content="Вставьте ссылку Dola и скачайте оригинальные изображения и видео без водяного знака. Бесплатно, без регистрации." />
+  <meta name="twitter:image" content="/og.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/favicon.svg" />
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Dola Downloader","applicationCategory":"MultimediaApplication","operatingSystem":"Any","description":"Бесплатный инструмент для скачивания изображений и видео, созданных ИИ в Dola (dola.com), без водяного знака. Вставьте ссылку на беседу и получите оригиналы за секунды.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Скачивайте изображения Dola без водяного знака","Скачивайте видео Dola без водяного знака","Без входа и без расширений для браузера"]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Скачанный контент действительно без водяного знака?","acceptedAnswer":{"@type":"Answer","text":"Да. Инструмент читает официальные данные беседы и извлекает оригинальные файлы в полном разрешении (приложение накладывает водяной знак только при показе), поэтому вы получаете чистый исходник."}},{"@type":"Question","name":"Нужен ли вход в Dola или установка чего-либо?","acceptedAnswer":{"@type":"Answer","text":"Без регистрации, без расширений, без программ. Всё работает в вашем браузере через этот сайт."}},{"@type":"Question","name":"Работает ли на телефоне?","acceptedAnswer":{"@type":"Answer","text":"Да. Сайт полностью работает в мобильном браузере: вставьте ссылку, получите и сохраните — ничего устанавливать не нужно."}},{"@type":"Question","name":"Сохраняете ли вы мои ссылки или файлы?","acceptedAnswer":{"@type":"Answer","text":"Нет. Ссылка обрабатывается в памяти, а файлы передаются напрямую в ваш браузер. Ничего не хранится на наших серверах."}}]}]}</script>
+  <style>
+    :root {
+      --ink: #1c2333; --sub: #5b6478; --line: #e5e9f1; --card: #ffffff;
+      --bg: #f6f7fa; --accent: #2563eb; --accent-dark: #1d4fd8; --ok: #178a50; --err: #c2363b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: "Segoe UI", system-ui, -apple-system, Arial, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    header { position: sticky; top: 0; z-index: 50; background: var(--card); border-bottom: 1px solid var(--line); padding: 14px 0; box-shadow: 0 2px 10px rgba(30,50,90,.05); }
+    header .wrap { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+    header .dot { width: 30px; height: 30px; border-radius: 8px; background: var(--accent); display: inline-block; flex: none; }
+    header .sub { font-weight: 400; color: var(--sub); font-size: 13px; }
+    header .lang { margin-left: auto; flex: none; }
+    header .lang select { font-size: 13px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: #fff; color: var(--ink); max-width: 160px; }
+
+    .hero { text-align: center; padding: 54px 0 26px; }
+    .hero h1 { font-size: 34px; letter-spacing: .2px; }
+    .hero .lead { color: var(--sub); margin-top: 10px; font-size: 16px; max-width: 660px; margin-left: auto; margin-right: auto; }
+
+    .search { background: var(--card); border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 3px 14px rgba(30,50,90,.06); padding: 18px; max-width: 720px; margin: 26px auto 0; }
+    .row { display: flex; gap: 10px; }
+    .row input { flex: 1; min-width: 0; font-size: 15px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; outline: none; background:#fbfcfe; transition: border-color .18s ease, box-shadow .18s ease; }
+    .row input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(37,99,235,.12); }
+    button.primary { background: var(--accent); color: #fff; border: 0; border-radius: 10px; padding: 12px 26px; font-size: 15px; font-weight: 600; cursor: pointer; transition: background .18s ease, transform .12s ease; white-space: nowrap; }
+    button.primary:hover { background: var(--accent-dark); }
+    button.primary:active { transform: scale(.98); }
+    button.primary:disabled { background: #9db4e8; cursor: wait; }
+    .hint { font-size: 13px; color: var(--sub); margin-top: 10px; text-align: left; }
+
+    #status { max-width: 720px; margin: 18px auto 0; font-size: 14px; border-radius: 10px; padding: 12px 16px; display: none; transition: opacity .25s ease; }
+    #status.err { display: block; background: #fdeeee; color: var(--err); border: 1px solid #f5cfd0; }
+    #status.loading { display: block; background: #eef3fe; color: var(--accent-dark); border: 1px solid #d6e3fb; }
+    #results { text-align: left; }
+    #vidGrid { grid-template-columns: repeat(auto-fill, minmax(260px, 340px)); }
+
+    .section { margin-top: 44px; }
+    .section h2 { font-size: 20px; margin-bottom: 14px; }
+    .section h3 { font-size: 16px; margin: 0 0 6px; }
+    .section > p { color: var(--sub); font-size: 14.5px; margin-bottom: 12px; }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+    .media-card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(30,50,90,.05); opacity: 0; transform: translateY(8px); animation: rise .45s ease forwards; }
+    @keyframes rise { to { opacity: 1; transform: none; } }
+    .media-card video { width: 100%; display: block; background: #eef0f4; aspect-ratio: 1/1; object-fit: cover; }
+    .ph { position: relative; aspect-ratio: 1/1; background: #eef0f4; overflow: hidden; }
+    .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .ph .lqip { position: absolute; inset: 0; filter: blur(16px); transform: scale(1.15); }
+    .ph .full { position: relative; z-index: 1; opacity: 0; transition: opacity .3s ease; }
+    .ph .full.ready { opacity: 1; }
+    .media-card .body { padding: 12px 14px; }
+    .media-card .meta { font-size: 12.5px; color: var(--sub); margin-bottom: 10px; word-break: break-word; }
+    .dl { display: inline-block; background: var(--accent); color: #fff; font-size: 13.5px; font-weight: 600; padding: 8px 16px; border-radius: 8px; transition: background .18s ease; }
+    .dl:hover { background: var(--accent-dark); text-decoration: none; }
+
+    .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+    .step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; font-size: 14px; }
+    .step b { display: inline-flex; width: 24px; height: 24px; border-radius: 50%; background: #eef3fe; color: var(--accent-dark); align-items: center; justify-content: center; margin-bottom: 8px; }
+    .step p { color: var(--sub); }
+
+    .specs { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .spec { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+    .spec h3 { font-size: 15px; }
+    .spec ul { margin: 8px 0 0 18px; color: var(--sub); font-size: 14px; }
+    .spec li { margin-bottom: 4px; }
+
+    details { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin-bottom: 10px; }
+    summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+    details p { margin-top: 8px; color: var(--sub); font-size: 14px; }
+
+    /* 图文演示折叠区：显眼但不刺眼的蓝色提示条，与整站色调统一 */
+    .visual-guide { margin-top: 18px; border: 1px solid #cfe0fb; border-radius: 12px; background: #f5f9ff; padding: 0; overflow: hidden; }
+    .visual-guide summary { padding: 14px 18px; display: flex; align-items: center; gap: 10px; color: #17439c; font-weight: 600; font-size: 14.5px; list-style: none; }
+    .visual-guide summary::-webkit-details-marker { display: none; }
+    .visual-guide summary .badge { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 14px; }
+    .visual-guide summary .caret { margin-left: auto; flex: none; color: var(--accent); transition: transform .2s ease; }
+    .visual-guide[open] summary .caret { transform: rotate(90deg); }
+    .visual-guide .guide-body { padding: 2px 18px 18px; }
+    .guide-step { margin-top: 14px; }
+    .guide-step img { width: 100%; max-width: 460px; display: block; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+    .guide-step .cap { font-size: 13.5px; color: var(--sub); margin-bottom: 6px; font-weight: 600; }
+    .guide-note { margin-top: 14px; font-size: 13px; color: var(--sub); }
+
+    footer { margin-top: 56px; padding: 22px 0 34px; border-top: 1px solid var(--line); font-size: 13px; color: var(--sub); background: var(--card); }
+    footer .wrap { display: flex; flex-direction: column; gap: 6px; }
+
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 26px; }
+      .steps, .specs { grid-template-columns: 1fr; }
+      .row { flex-direction: column; }
+      button.primary { width: 100%; }
+      header .sub { display: none; }
+      header .wrap { flex-wrap: wrap; row-gap: 6px; }
+      header .wrap { font-size: 16px; }
+      header .dot { width: 26px; height: 26px; border-radius: 7px; }
+      header .lang select { max-width: 118px; font-size: 12px; padding: 5px 6px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap"><span class="dot" aria-hidden="true"></span> Dola Downloader <span class="sub">· без водяного знака</span><span class="lang"><select id="langSel" aria-label="Language"><option value="/">English</option>
+            <option value="/zh-cn/">简体中文</option>
+            <option value="/zh-tw/">繁體中文</option>
+            <option value="/es/">Español</option>
+            <option value="/pt-br/">Português (BR)</option>
+            <option value="/id/">Bahasa Indonesia</option>
+            <option value="/ms/">Bahasa Melayu</option>
+            <option value="/ru/" selected>Русский</option>
+            <option value="/vi/">Tiếng Việt</option>
+            <option value="/fil/">Filipino</option></select></span></div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <h1>Скачивайте изображения и видео Dola AI — без водяного знака</h1>
+      <p class="lead">Вставьте ссылку на беседу Dola и сразу сохраните оригинальные файлы. Бесплатно · Без регистрации · Без рекламы.</p>
+
+      <form class="search" id="form" autocomplete="off">
+        <div class="row">
+          <label for="urlInput" style="position:absolute;left:-9999px">Dola share link</label>
+          <input id="urlInput" type="text" inputmode="url" placeholder="https://www.dola.com/thread/..." spellcheck="false" />
+          <button class="primary" id="goBtn" type="submit">Получить</button>
+        </div>
+        <div class="hint">Как получить ссылку: в приложении или на сайте Dola удерживайте (или наведите курсор на) ответ ИИ и выберите <b>Поделиться → Скопировать ссылку</b>, затем вставьте её сюда.</div>
+      </form>
+
+      <div id="status" role="status" aria-live="polite"></div>
+
+      <div id="results" class="section" hidden>
+        <div class="section" id="imgSection" hidden>
+          <h2 id="imgTitle">Изображения</h2>
+          <div class="grid" id="imgGrid"></div>
+        </div>
+        <div class="section" id="vidSection" hidden>
+          <h2 id="vidTitle">Видео</h2>
+          <div class="grid" id="vidGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Что можно скачать</h2>
+      <div class="specs">
+        <div class="spec">
+          <h3>Изображения ИИ · без водяного знака</h3>
+          <ul><li>Оригиналы в полном разрешении (обычно 1024–2048 px)</li><li>Исходный файл PNG / JPEG без логотипа</li><li>Текст промпта отображается у каждого изображения</li></ul>
+        </div>
+        <div class="spec">
+          <h3>Видео ИИ · без водяного знака</h3>
+          <ul><li>MP4 до 1080p с оригинальным звуком</li><li>Обложка прилагается</li><li>Воспроизведение прямо на странице перед сохранением</li></ul>
+        </div>
+      </div>
+      <p style="margin-top:12px">Работает с любой публичной ссылкой на беседу Dola (<code>www.dola.com/thread/…</code>). Поддерживаются беседы, созданные с помощью генерации изображений и видео Dola; в текстовых беседах скачивать нечего.</p>
+    </section>
+
+    <section class="section">
+      <h2>Как это работает</h2>
+      <div class="steps">
+        <div class="step"><b>1</b><h3>Создайте в Dola</h3><p>Создайте изображение или видео с помощью генерации ИИ Dola в любой беседе.</p></div>
+        <div class="step"><b>2</b><h3>Поделитесь и скопируйте ссылку</h3><p>Нажмите кнопку «Поделиться» у ответа в Dola и выберите «Скопировать ссылку», чтобы получить URL dola.com/thread.</p></div>
+        <div class="step"><b>3</b><h3>Получите и сохраните</h3><p>Вставьте ссылку выше и нажмите «Получить» — чистые оригиналы появятся через несколько секунд.</p></div>
+      </div>
+
+      <details class="visual-guide">
+        <summary><span class="badge" aria-hidden="true">▸</span><span>Не нашли нужную кнопку? Откройте пошаговую картинку-инструкцию ↓</span><span class="caret" aria-hidden="true">›</span></summary>
+        <div class="guide-body">
+          <div class="guide-step">
+            <div class="cap">1 · Создайте в Dola</div>
+            <img src="/guide/step1-tap-share.png" alt="Step 1: tap the share icon below the AI reply in Dola" loading="lazy" decoding="async" />
+          </div>
+          <div class="guide-step">
+            <div class="cap">2 · Поделитесь и скопируйте ссылку</div>
+            <img src="/guide/step2-copy-link.png" alt="Step 2: tap the blue Copy link button" loading="lazy" decoding="async" />
+          </div>
+          <div class="guide-step">
+            <div class="cap">3 · Получите и сохраните</div>
+            <img src="/guide/step3-paste-link.png" alt="Step 3: paste the link, press Fetch, then download" loading="lazy" decoding="async" />
+          </div>
+          <p class="guide-note">На скриншотах показаны точные кнопки в приложении Dola и на этой странице — следуйте красным стрелкам.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="section">
+      <h2>Частые вопросы</h2>
+      <details><summary>Скачанный контент действительно без водяного знака?</summary><p>Да. Инструмент читает официальные данные беседы и извлекает оригинальные файлы в полном разрешении (приложение накладывает водяной знак только при показе), поэтому вы получаете чистый исходник.</p></details>
+      <details><summary>Нужен ли вход в Dola или установка чего-либо?</summary><p>Без регистрации, без расширений, без программ. Всё работает в вашем браузере через этот сайт.</p></details>
+      <details><summary>Работает ли на телефоне?</summary><p>Да. Сайт полностью работает в мобильном браузере: вставьте ссылку, получите и сохраните — ничего устанавливать не нужно.</p></details>
+      <details><summary>Сохраняете ли вы мои ссылки или файлы?</summary><p>Нет. Ссылка обрабатывается в памяти, а файлы передаются напрямую в ваш браузер. Ничего не хранится на наших серверах.</p></details>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© <span id="year"></span> Dola Downloader. Не официальный продукт Dola; не аффилирован с ByteDance. Все права на ИИ-контент принадлежат их законным владельцам.</div>
+      <div>Скачивайте только тот контент, на который у вас есть права. Уважайте Условия обслуживания Dola.</div>
+    </div>
+  </footer>
+
+  <script>
+    const T = {"currentPath":"/ru/","langCode":"ru","downloadBtn":"Скачать (без водяного знака)","imagesTitle":"Изображения","videosTitle":"Видео","pasteNothing":"Сначала вставьте ссылку на беседу Dola.","loading":"Получаем файлы из Dola…","errBadUrl":"Эта ссылка не похожа на ссылку Dola. Пример: https://www.dola.com/thread/AbCdEf123","errGeo":"Сервис Dola временно недоступен с наших серверов. Попробуйте снова через минуту.","errInvalid":"Ссылка не найдена, удалена или истекла. Создайте новую ссылку в Dola.","errNoMedia":"В этой беседе нет изображений или видео, созданных ИИ.","errInternal":"Dola не смог обработать эту беседу. Проверьте ссылку и попробуйте ещё раз.","errNetwork":"Ошибка сети — не удалось связаться с сервером. Попробуйте снова.","errGeneric":"Что-то пошло не так. Попробуйте ещё раз."};
+    const form = document.getElementById('form');
+    const btn = document.getElementById('goBtn');
+    const input = document.getElementById('urlInput');
+    const statusEl = document.getElementById('status');
+    const results = document.getElementById('results');
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const errText = (code, msg) => {
+      if (code === 'bad_url') return T.errBadUrl;
+      if (code === 'geo_blocked') return T.errGeo;
+      if (code === 'share_invalid') return T.errInvalid;
+      if (code === 'no_media') return T.errNoMedia;
+      if (code === 'dola_error' || code === 'internal') return T.errInternal;
+      return msg || T.errGeneric;
+    };
+
+    const fmt = (n) => n > 1048576 ? (n / 1048576).toFixed(1) + ' MB' : n > 1024 ? (n / 1024).toFixed(0) + ' KB' : n + ' B';
+
+    function setStatus(text, cls) {
+      if (!text) { statusEl.className = ''; statusEl.style.display = 'none'; statusEl.textContent = ''; return; }
+      statusEl.className = cls;
+      statusEl.textContent = text;
+      statusEl.style.display = 'block';
+    }
+
+    function extOf(url, fallback) {
+      const path = String(url).split('?')[0];
+      const m = path.match(/\.(png|jpe?g|webp|heic|gif|mp4|mov)$/i);
+      return m ? m[1].toLowerCase().replace('jpeg', 'jpg') : fallback;
+    }
+
+    function el(tag, cls, text) {
+      const n = document.createElement(tag);
+      if (cls) n.className = cls;
+      if (text != null) n.textContent = text;
+      return n;
+    }
+
+    function renderImages(list) {
+      const grid = document.getElementById('imgGrid');
+      grid.textContent = '';
+      list.forEach((it, i) => {
+        const ext = extOf(it.url, 'png');
+        const proxy = '/api/download?inline=1&url=' + encodeURIComponent(it.url);
+        const dl = '/api/download?url=' + encodeURIComponent(it.url) + '&name=' + encodeURIComponent('dola-image-' + (i + 1) + '.' + ext);
+
+        const card = el('div', 'media-card');
+        card.style.animationDelay = (i * 60) + 'ms';
+
+        // 两段式预览：小缩略图（模糊、几十 KB）立即显示，原图加载完淡入替换
+        const ph = el('div', 'ph');
+        if (it.thumb) {
+          const lqip = document.createElement('img');
+          lqip.className = 'lqip';
+          lqip.src = '/api/download?inline=1&url=' + encodeURIComponent(it.thumb);
+          lqip.alt = '';
+          lqip.setAttribute('aria-hidden', 'true');
+          let ltries = 0;
+          lqip.onerror = () => { if (ltries++ < 3) setTimeout(() => { lqip.src = lqip.src.split('&r=')[0] + '&r=' + ltries; }, 500 * ltries); else lqip.style.display = 'none'; };
+          ph.appendChild(lqip);
+        }
+
+        const img = document.createElement('img');
+        img.className = 'full';
+        img.loading = i < 4 ? 'eager' : 'lazy';
+        img.decoding = 'async';
+        if (i < 2) { try { img.fetchPriority = 'high'; } catch (e) {} }
+        img.src = proxy;
+        img.alt = it.prompt ? 'Dola AI: ' + it.prompt : 'Dola AI ' + (i + 1);
+        img.onload = () => img.classList.add('ready');
+        let tries = 0;
+        img.onerror = () => { if (tries++ < 3) setTimeout(() => { img.src = proxy + '&r=' + tries; }, 500 * tries); };
+        ph.appendChild(img);
+
+        card.appendChild(ph);
+
+        const body = el('div', 'body');
+        const meta = el('div', 'meta');
+        meta.appendChild(document.createTextNode(it.width + '×' + it.height));
+        if (it.prompt) {
+          meta.appendChild(document.createTextNode(' · '));
+          const span = el('span', null, it.prompt.length > 40 ? it.prompt.slice(0, 40) + '…' : it.prompt);
+          span.title = it.prompt;
+          meta.appendChild(span);
+        }
+        body.appendChild(meta);
+        const a = el('a', 'dl', T.downloadBtn);
+        a.href = dl;
+        body.appendChild(a);
+        card.appendChild(body);
+        grid.appendChild(card);
+      });
+    }
+
+    function renderVideos(list) {
+      const grid = document.getElementById('vidGrid');
+      grid.textContent = '';
+      list.forEach((it, i) => {
+        const ext = extOf(it.url, 'mp4');
+        const proxy = '/api/download?inline=1&url=' + encodeURIComponent(it.url);
+        const dl = '/api/download?url=' + encodeURIComponent(it.url) + '&name=' + encodeURIComponent('dola-video-' + (i + 1) + '.' + ext);
+
+        const card = el('div', 'media-card');
+        card.style.animationDelay = (i * 60) + 'ms';
+
+        const video = document.createElement('video');
+        video.src = proxy;
+        video.controls = true;
+        video.preload = 'metadata';
+        video.playsInline = true;
+        if (it.poster) video.poster = '/api/download?inline=1&url=' + encodeURIComponent(it.poster);
+        card.appendChild(video);
+
+        const body = el('div', 'body');
+        const bits = [
+          it.definition || null,
+          (it.width && it.height) ? it.width + '×' + it.height : null,
+          it.duration ? Math.round(it.duration) + 's' : null,
+          it.size_bytes ? fmt(it.size_bytes) : null,
+        ].filter(Boolean).join(' · ');
+        body.appendChild(el('div', 'meta', bits || 'Video'));
+        const a = el('a', 'dl', T.downloadBtn);
+        a.href = dl;
+        body.appendChild(a);
+        card.appendChild(body);
+        grid.appendChild(card);
+      });
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const url = input.value.trim();
+      if (!url) { setStatus(T.pasteNothing, 'err'); return; }
+      results.hidden = true;
+      btn.disabled = true;
+      setStatus(T.loading, 'loading');
+      try {
+        const resp = await fetch('/api/parse', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ url }) });
+        const data = await resp.json().catch(() => ({}));
+        if (!resp.ok || !data.success) {
+          setStatus(errText(data.error, data.message), 'err');
+          return;
+        }
+        const images = data.images || [];
+        const videos = data.videos || [];
+        setStatus(null);
+        renderImages(images);
+        renderVideos(videos);
+        document.getElementById('imgSection').hidden = !images.length;
+        document.getElementById('vidSection').hidden = !videos.length;
+        document.getElementById('imgTitle').textContent = T.imagesTitle + ' (' + images.length + ')';
+        document.getElementById('vidTitle').textContent = T.videosTitle + ' (' + videos.length + ')';
+        results.hidden = false;
+        results.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      } catch (err) {
+        setStatus(T.errNetwork, 'err');
+      } finally {
+        btn.disabled = false;
+      }
+    });
+
+    input.addEventListener('paste', () => {
+      setTimeout(() => {
+        if (input.value.trim() && !btn.disabled) form.requestSubmit();
+      }, 250);
+    });
+
+    const sel = document.getElementById('langSel');
+    if (sel) {
+      sel.value = T.currentPath;
+      sel.addEventListener('change', () => {
+        try { localStorage.setItem('dola_lang_path', sel.value); } catch (e) {}
+        location.href = sel.value;
+      });
+    }
+  </script>
+</body>
+</html>
